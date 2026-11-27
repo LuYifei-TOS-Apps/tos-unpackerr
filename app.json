@@ -1,0 +1,33 @@
+{
+  "id": "unpackerr",
+  "recipe": "unpackerr-v1",
+  "version": "1.0.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-unpackerr#readme",
+  "official": "https://unpackerr.zip/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Unpackerr",
+      "auth": "Go Lift and Unpackerr contributors",
+      "descript": "Watch a NAS folder and unpack incoming archives into a separate output folder.",
+      "important": "Open port 19250 on a trusted network and retrieve your generated password from the application data directory.",
+      "release_note": "Initial TOS package for Unpackerr 1.0.1."
+    },
+    "zh-cn": {
+      "name": "Unpackerr",
+      "auth": "Go Lift 与 Unpackerr 贡献者",
+      "descript": "监看 NAS 目录，将新到的压缩包自动解压到独立的输出目录。",
+      "important": "请在可信网络使用 19250 端口，并在应用数据目录读取生成的密码。",
+      "release_note": "首次发布 Unpackerr 1.0.1 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Unpackerr",
+      "auth": "Go Lift 與 Unpackerr 貢獻者",
+      "descript": "監看 NAS 目錄，將新到的壓縮檔案自動解壓到獨立的輸出目錄。",
+      "important": "請於可信網絡使用 19250 連接埠，並在應用程式資料目錄讀取產生的密碼。",
+      "release_note": "首次發佈 Unpackerr 1.0.1 的 TOS 安裝套件。"
+    }
+  }
+}
